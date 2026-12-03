@@ -1,0 +1,25 @@
+﻿N. Prueba;Archivo de pruebas;Prueba;Resultado;Segundos;Codigo
+1;pruebas/test_modelos_y_validaciones;test_str_de_noticia;PASÓ;2.28;python -m pytest pruebas/test_modelos_y_validaciones.py::test_str_de_noticia -v
+2;pruebas/test_modelos_y_validaciones;test_orden_por_defecto_mas_reciente_primero;PASÓ;0.83;python -m pytest pruebas/test_modelos_y_validaciones.py::test_orden_por_defecto_mas_reciente_primero -v
+3;pruebas/test_modelos_y_validaciones;test_badge_reciente_en_admin[hoy];PASÓ;0.53;"python -m pytest ""pruebas/test_modelos_y_validaciones.py::test_badge_reciente_en_admin[hoy]"" -v"
+4;pruebas/test_modelos_y_validaciones;test_badge_reciente_en_admin[hace 6 dias];PASÓ;0.51;"python -m pytest ""pruebas/test_modelos_y_validaciones.py::test_badge_reciente_en_admin[hace 6 dias]"" -v"
+5;pruebas/test_modelos_y_validaciones;test_badge_reciente_en_admin[hace 8 dias];PASÓ;0.65;"python -m pytest ""pruebas/test_modelos_y_validaciones.py::test_badge_reciente_en_admin[hace 8 dias]"" -v"
+6;pruebas/test_modelos_y_validaciones;test_badge_reciente_en_admin[hace un mes];PASÓ;0.53;"python -m pytest ""pruebas/test_modelos_y_validaciones.py::test_badge_reciente_en_admin[hace un mes]"" -v"
+7;pruebas/test_modelos_y_validaciones;test_validacion_campos_obligatorios_y_longitud[sin titulo];PASÓ;0.76;"python -m pytest ""pruebas/test_modelos_y_validaciones.py::test_validacion_campos_obligatorios_y_longitud[sin titulo]"" -v"
+8;pruebas/test_modelos_y_validaciones;test_validacion_campos_obligatorios_y_longitud[sin lugar];PASÓ;0.67;"python -m pytest ""pruebas/test_modelos_y_validaciones.py::test_validacion_campos_obligatorios_y_longitud[sin lugar]"" -v"
+9;pruebas/test_modelos_y_validaciones;test_validacion_campos_obligatorios_y_longitud[sin descripcion];PASÓ;0.71;"python -m pytest ""pruebas/test_modelos_y_validaciones.py::test_validacion_campos_obligatorios_y_longitud[sin descripcion]"" -v"
+10;pruebas/test_modelos_y_validaciones;test_validacion_campos_obligatorios_y_longitud[titulo muy largo];PASÓ;0.79;"python -m pytest ""pruebas/test_modelos_y_validaciones.py::test_validacion_campos_obligatorios_y_longitud[titulo muy largo]"" -v"
+11;pruebas/test_permisos_admin;test_anonimo_no_entra_al_admin[panel principal];PASÓ;0.83;"python -m pytest ""pruebas/test_permisos_admin.py::test_anonimo_no_entra_al_admin[panel principal]"" -v"
+12;pruebas/test_permisos_admin;test_anonimo_no_entra_al_admin[listado noticias];PASÓ;0.59;"python -m pytest ""pruebas/test_permisos_admin.py::test_anonimo_no_entra_al_admin[listado noticias]"" -v"
+13;pruebas/test_permisos_admin;test_anonimo_no_entra_al_admin[crear noticia];PASÓ;0.63;"python -m pytest ""pruebas/test_permisos_admin.py::test_anonimo_no_entra_al_admin[crear noticia]"" -v"
+14;pruebas/test_permisos_admin;test_usuario_sin_staff_no_entra_al_admin;PASÓ;1.59;python -m pytest pruebas/test_permisos_admin.py::test_usuario_sin_staff_no_entra_al_admin -v
+15;pruebas/test_permisos_admin;test_superusuario_si_entra_a_gestionar_noticias;PASÓ;2.86;python -m pytest pruebas/test_permisos_admin.py::test_superusuario_si_entra_a_gestionar_noticias -v
+16;pruebas/test_regresion;test_busqueda_con_espacios_al_inicio_y_final_funciona;PASÓ;1.24;python -m pytest pruebas/test_regresion.py::test_busqueda_con_espacios_al_inicio_y_final_funciona -v
+17;pruebas/test_vistas_integracion;test_pagina_inicio_carga_bien;PASÓ;0.73;python -m pytest pruebas/test_vistas_integracion.py::test_pagina_inicio_carga_bien -v
+18;pruebas/test_vistas_integracion;test_busqueda_noticias_por_texto[buscar por titulo];PASÓ;0.85;"python -m pytest ""pruebas/test_vistas_integracion.py::test_busqueda_noticias_por_texto[buscar por titulo]"" -v"
+19;pruebas/test_vistas_integracion;test_busqueda_noticias_por_texto[buscar por palabra clave];PASÓ;0.67;"python -m pytest ""pruebas/test_vistas_integracion.py::test_busqueda_noticias_por_texto[buscar por palabra clave]"" -v"
+20;pruebas/test_vistas_integracion;test_busqueda_noticias_por_texto[buscar en descripcion];PASÓ;0.71;"python -m pytest ""pruebas/test_vistas_integracion.py::test_busqueda_noticias_por_texto[buscar en descripcion]"" -v"
+21;pruebas/test_vistas_integracion;test_filtro_por_lugar;PASÓ;0.67;python -m pytest pruebas/test_vistas_integracion.py::test_filtro_por_lugar -v
+22;pruebas/test_vistas_integracion;test_detalle_noticia_muestra_info_y_recientes;PASÓ;0.69;python -m pytest pruebas/test_vistas_integracion.py::test_detalle_noticia_muestra_info_y_recientes -v
+23;pruebas/test_vistas_integracion;test_detalle_noticia_que_no_existe_da_404;PASÓ;0.65;python -m pytest pruebas/test_vistas_integracion.py::test_detalle_noticia_que_no_existe_da_404 -v
+24;pruebas/test_vistas_integracion;test_vista_archivo_tabla_noticias;PASÓ;0.73;python -m pytest pruebas/test_vistas_integracion.py::test_vista_archivo_tabla_noticias -v
